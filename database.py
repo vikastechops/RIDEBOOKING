@@ -13,6 +13,11 @@ def get_db_connection():
         if connection.is_connected():
             print("Connected to MySQL database")
             return connection
-    except Error as e:
-        print(f"Error connecting to MySQL: {e}")
+    except Error as erroroccured:
+        print(f"Error connecting to MySQL: {erroroccured}")
         return None
+db = get_db_connection()
+
+if db:
+    print("Database connection successful!")
+    db.close()

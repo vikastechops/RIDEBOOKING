@@ -1,0 +1,87 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #00A5E3, #FC6238);
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.signup-container h1 {
+    color: #FC6238;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.signup-container h2 {
+    color: #00A5E3;
+    font-size: 24px;
+}
+
+.signup-container p {
+    color: gray;
+    font-size: 14px;
+}
+
+.form-label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-control,
+.form-select {
+    height: 42px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #00A5E3;
+    box-shadow: none;
+}
+
+.form-check-input:checked {
+    background-color: #00A5E3;
+    border-color: #00A5E3;
+}
+
+.btn-primary {
+    background-color: #FC6238;
+    border: none;
+    height: 45px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.btn-primary:hover {
+    background-color: #e94d26;
+}
+
+.login-link {
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #00A5E3;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    color: #FC6238;
+}
+
+@media (max-width: 576px) {
+    .signup-container {
+        padding: 20px;
+        margin: 15px;
+    }
+}
