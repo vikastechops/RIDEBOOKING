@@ -6,7 +6,7 @@ def get_db_connection():
         connection = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="aq1sw2aq1",
+            password="<<<password>",
             database="ride_booking_db",
             port=3306
         )
